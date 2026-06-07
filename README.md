@@ -1,5 +1,7 @@
 # DreaMScope
 
+![DreaMScope badge](assets/dreamscope_badge.svg)
+
 **Embedding-guided discovery of novel natural product candidates from MS/MS data**
 
 DreaMScope is a web tool for prioritizing novel natural product candidates from untargeted MS/MS spectra. It converts uploaded spectra into DreaMS embeddings, compares them against a reference pool built from GNPS and DN-studied natural product spectra, and ranks features by reference-neighborhood novelty, internal support, and MS/MS quality.
