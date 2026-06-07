@@ -54,7 +54,7 @@
   <!-- wordmark -->
   <g transform="translate(292 77)">
     <text x="0" y="66" font-family="Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="68" font-weight="800" letter-spacing="0" fill="#f8fbff">DreaM<tspan fill="#7dd3fc">Scope</tspan></text>
-    <text x="4" y="112" font-family="Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="25" font-weight="600" letter-spacing="0" fill="#bfdbfe">targeted novelty discovery from MS/MS data</text>
+    <text x="4" y="112" font-family="Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="25" font-weight="600" letter-spacing="0" fill="#bfdbfe">novelty prioritization from MS/MS data</text>
 
     <g transform="translate(4 142)">
       <rect x="0" y="0" width="142" height="34" rx="17" fill="#102b4c" stroke="#7dd3fc" stroke-opacity="0.45"/>
@@ -63,11 +63,11 @@
 
       <rect x="158" y="0" width="174" height="34" rx="17" fill="#102b4c" stroke="#0f9f8e" stroke-opacity="0.45"/>
       <circle cx="182" cy="17" r="6" fill="#0f9f8e"/>
-      <text x="198" y="23" font-family="Inter, ui-sans-serif, system-ui" font-size="16" font-weight="700" fill="#ecfdf9">LC feature</text>
+      <text x="198" y="23" font-family="Inter, ui-sans-serif, system-ui" font-size="16" font-weight="700" fill="#ecfdf9">Embedding</text>
 
-      <rect x="348" y="0" width="178" height="34" rx="17" fill="#102b4c" stroke="#60a5fa" stroke-opacity="0.55"/>
+      <rect x="348" y="0" width="152" height="34" rx="17" fill="#102b4c" stroke="#60a5fa" stroke-opacity="0.55"/>
       <circle cx="372" cy="17" r="6" fill="#60a5fa"/>
-      <text x="388" y="23" font-family="Inter, ui-sans-serif, system-ui" font-size="16" font-weight="700" fill="#eff6ff">scope priority</text>
+      <text x="388" y="23" font-family="Inter, ui-sans-serif, system-ui" font-size="16" font-weight="700" fill="#eff6ff">Priority</text>
     </g>
   </g>
 </svg>
